@@ -8,21 +8,11 @@ I'm an Electronics and Communication Engineering undergraduate at SRM University
 
 ## Projects
 
-### Agentic AI and software
-
-- **[ScarTrace](https://github.com/Scartrace/scartrace)**<br>
-  Semiconductor inspection workflow using supplier history, sensor drift, and active policies. Matched 25 of 25 expected verdicts on synthetic shipments.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html) · [Live demo](https://scartrace.vercel.app/)
-
-- **[Learnwise](https://github.com/Anish22-vs/PERSONALIZED-LEARNING-)**<br>
-  Study planner that combines Google Classroom assignments and Drive PDFs with adaptive quizzes.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/learnwise.html) · [Live demo](https://learnwise-study-planner.vercel.app/)
-
-- **[Socket Programming in Python](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-)**<br>
-  Local TCP and UDP demos with a thread-per-client TCP server. Includes source and console captures.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html)
-
 ### VLSI, embedded systems, and control
+
+- **[BathSafe — Smart IoT Bathroom Safety System](https://github.com/Anish22-vs/BATHSAFE-)**<br>
+  AWS Winter Hackathon team project. My contribution focused on embedded hardware: Arduino Uno firmware, four sensors (PIR, ultrasonic, sound and DHT11), local buzzer/LED alerts and a Raspberry Pi Python gateway. Integrated USB serial at 115,200 baud with a cloud-connected dashboard for 15-minute safety check-ins and simulated CO alert events.<br>
+  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html) · [Live application](https://bathsafe-msdo.vercel.app/)
 
 - **[Hardware TEA Encryption Core](https://github.com/Anish22-vs/verilog-tea-encryption)**<br>
   Verilog design that reuses one round datapath across 32 iterations. A self-checking testbench verified encryption and decryption.<br>
@@ -40,6 +30,20 @@ I'm an Electronics and Communication Engineering undergraduate at SRM University
   MATLAB and Simulink study comparing DC motor speed tracking with and without a PID controller.<br>
   [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/pid-controller.html)
 
+### Agentic AI and software
+
+- **[ScarTrace](https://github.com/Scartrace/scartrace)**<br>
+  Semiconductor inspection workflow using supplier history, sensor drift, and active policies. Matched 25 of 25 expected verdicts on synthetic shipments.<br>
+  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html) · [Live demo](https://scartrace.vercel.app/)
+
+- **[Learnwise](https://github.com/Anish22-vs/PERSONALIZED-LEARNING-)**<br>
+  Study planner that combines Google Classroom assignments and Drive PDFs with adaptive quizzes.<br>
+  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/learnwise.html) · [Live demo](https://learnwise-study-planner.vercel.app/)
+
+- **[Socket Programming in Python](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-)**<br>
+  Local TCP and UDP demos with a thread-per-client TCP server. Includes source and console captures.<br>
+  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html)
+
 ### Image processing research
 
 - **[Multilevel Crop Image Thresholding](https://github.com/Anish22-vs/Multilevel-Thresholding-of-Crop-Images-Using-RMCE-and-CHIO)**<br>
@@ -48,8 +52,9 @@ I'm an Electronics and Communication Engineering undergraduate at SRM University
 
 ## Technical skills
 
-- **Digital design and verification** · Verilog HDL, FSM design, self-checking testbenches, Xilinx Vivado, Icarus Verilog, Cadence
-- **Embedded systems and control** · ESP32, Arduino C++, sensor integration, MATLAB, Simulink
-- **Software and applied AI** · Python, NumPy, scikit-image, Hindsight, FastAPI, Next.js
+- **VLSI design and verification** · Verilog HDL, Verilog RTL, self-checking testbenches, Xilinx Vivado, Icarus Verilog, Cadence (basic)
+- **Embedded systems** · Arduino Uno, ESP32, Raspberry Pi, sensor interfacing, I2C, Arduino IDE
+- **Programming and engineering tools** · C, Embedded C++, Python, MATLAB, Simulink
+- **Software and applied AI** · NumPy, scikit-image, Hindsight, FastAPI, Next.js
 
 [Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
