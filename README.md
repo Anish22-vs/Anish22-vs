@@ -2,13 +2,13 @@
 
 **VLSI Design & Verification · Embedded Systems · Applied AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Anish%20Kuchipudi-181818?style=flat-square&logo=vercel&logoColor=white)](https://anish-kuchipudi-portfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anish%20Kuchipudi-0A66C2?style=flat-square)](https://www.linkedin.com/in/anish-kuchipudi-197359349/) [![Email anishkuchipudi@gmail.com](https://img.shields.io/badge/Email-anishkuchipudi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anishkuchipudi@gmail.com) [![Resume](https://img.shields.io/badge/Resume-PDF-26735E?style=flat-square)](https://github.com/Anish22-vs/resume)
+<a href="https://anish-kuchipudi-portfolio.vercel.app/"><img src="./assets/profile/portfolio.png" width="165" height="20" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/anish-kuchipudi-197359349/"><img src="./assets/profile/linkedin.png" width="159" height="20" alt="LinkedIn"></a> <a href="mailto:anishkuchipudi@gmail.com"><img src="./assets/profile/email.png" width="218" height="20" alt="Email anishkuchipudi@gmail.com"></a> <a href="https://github.com/Anish22-vs/resume"><img src="./assets/profile/resume.png" width="91" height="20" alt="Resume"></a>
 
 ---
 
 ### About
 
-I'm an Electronics and Communication Engineering undergraduate at **SRM University-AP**, specializing in **VLSI Design**. I write Verilog RTL, build self-checking testbenches and prototype embedded systems. I'm looking for **Summer 2027 internships** in RTL design, verification and embedded systems.
+Electronics and Communication Engineering undergraduate at **SRM University-AP**, specializing in **VLSI Design**. I design and verify digital circuits in Verilog and build embedded systems for signal processing and sensor monitoring.
 
 ---
 
@@ -16,26 +16,41 @@ I'm an Electronics and Communication Engineering undergraduate at **SRM Universi
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[CardioEdge](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge.html)** | Built a 16-bit ECG pipeline. RTL simulation matched **13/13 beats** in a 10-second trace. The Python reference achieved **98.68% F1** across five MIT-BIH records. | Verilog, Vivado, Python | [Code](https://github.com/Anish22-vs/CARDIOEDGE) · [Demo](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge-demo.html) · [Reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports) |
-| **[TEA Core](https://anish-kuchipudi-portfolio.vercel.app/projects/hardware-tea.html)** | Reused one datapath for 32 rounds and verified encryption and decryption with a self-checking testbench. | Verilog, Vivado | [Code](https://github.com/Anish22-vs/verilog-tea-encryption) |
-| **[BathSafe](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html)** | Integrated four sensors, local alerts and a Raspberry Pi gateway for camera-free bathroom safety check-ins. | Arduino Uno, Raspberry Pi, Python | [Code](https://github.com/Anish22-vs/BATHSAFE-) · [Live](https://bathsafe-msdo.vercel.app/) |
-| **[ScarTrace](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html)** | Helped build a semiconductor shipment inspection tool. The team matched **25/25** expected decisions on synthetic shipments. | Agentic AI, FastAPI, Next.js | [Code](https://github.com/Scartrace/scartrace) · [Live](https://scartrace.vercel.app/) |
-| **[Smart Motor Monitor](https://anish-kuchipudi-portfolio.vercel.app/projects/smart-motor.html)** | Built a motor monitoring dashboard that flagged a stall at **130 mA** during testing. | ESP32, C++, Firebase | [Code](https://github.com/Anish22-vs/Smart-Motor-IoT) |
-| **[Crop Segmentation](https://anish-kuchipudi-portfolio.vercel.app/projects/crop-thresholding.html)** | Compared R-MCE and CHIO on crop images using PSNR, SSIM and runtime. | Python, MATLAB | [Code](https://github.com/Anish22-vs/Multilevel-Thresholding-of-Crop-Images-Using-RMCE-and-CHIO) |
+| **CardioEdge** | 16-bit ECG processor matched 13/13 beats in a 10-second RTL simulation | Verilog, Vivado, Python | [Code](https://github.com/Anish22-vs/CARDIOEDGE) · [Demo](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge-demo.html) |
+| **TEA Core** | 32-round encryption core verified with a self-checking testbench | Verilog, Vivado | [Code](https://github.com/Anish22-vs/verilog-tea-encryption) |
+| **BathSafe** | Camera-free safety check-ins with four sensors and local alerts | Arduino Uno, Raspberry Pi, Python | [Code](https://github.com/Anish22-vs/BATHSAFE-) · [Live](https://bathsafe-msdo.vercel.app/) |
+| **ScarTrace** | AI agents matched 25/25 expected inspection decisions on synthetic shipments | Agentic AI, FastAPI, Next.js | [Code](https://github.com/Scartrace/scartrace) · [Live](https://scartrace.vercel.app/) |
+| **Smart Motor Monitor** | Remote motor control and stall detection tested at 130 mA | ESP32, C++, Firebase | [Code](https://github.com/Anish22-vs/Smart-Motor-IoT) |
+| **Crop Segmentation** | Compared R-MCE and CHIO using PSNR, SSIM and runtime | Python, MATLAB | [Code](https://github.com/Anish22-vs/Multilevel-Thresholding-of-Crop-Images-Using-RMCE-and-CHIO) |
 
 ---
 
 ### Certifications
 
-- **[Control Design Onramp with Simulink](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5670f965-0795-45cd-9fa3-6094665c0b53)** — MathWorks
-- **[Simulink Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5bd9ed91-bb40-4dd5-9214-b4c49333c3f2)** — MathWorks
-- **[AI Fluency: Framework and Foundations](https://academy.claude.com/verify/b03a2e419d8b7b2115c7855cc201ed80)** — Claude Academy
-- **[Basics of AI and ML Lab](https://sandbox.omacs.in/verify_certificate?cert_id=UZDY9F8UWCDU)** — OMACS Technocraft
+- **Control Design Onramp with Simulink** — [MathWorks](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5670f965-0795-45cd-9fa3-6094665c0b53)
+- **Simulink Onramp** — [MathWorks](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5bd9ed91-bb40-4dd5-9214-b4c49333c3f2)
+- **AI Fluency: Framework and Foundations** — [Claude Academy](https://academy.claude.com/verify/b03a2e419d8b7b2115c7855cc201ed80)
+- **Basics of AI and ML Lab** — [OMACS Technocraft](https://sandbox.omacs.in/verify_certificate?cert_id=UZDY9F8UWCDU)
+
+---
+
+### Core Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **RTL Design** | Verilog HDL, finite state machines, fixed-point arithmetic |
+| **Verification** | Vivado, Icarus Verilog, self-checking testbenches, waveform analysis |
+| **Embedded Systems** | ESP32, Arduino Uno, Raspberry Pi, I²C, UART |
+| **Programming & Tools** | C, C++, Python, MATLAB, Simulink, Git |
 
 ---
 
 <details>
-<summary>More projects and technical skills</summary>
+<summary>More projects and case studies</summary>
+
+[CardioEdge](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge.html) · [TEA Core](https://anish-kuchipudi-portfolio.vercel.app/projects/hardware-tea.html) · [BathSafe](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html) · [ScarTrace](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html) · [Smart Motor Monitor](https://anish-kuchipudi-portfolio.vercel.app/projects/smart-motor.html) · [Crop Segmentation](https://anish-kuchipudi-portfolio.vercel.app/projects/crop-thresholding.html)
+
+[CardioEdge implementation reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports)
 
 - **[Service Counter Arrival Alert](https://github.com/Anish22-vs/arduino-projects)**<br>
   Arduino Uno and PIR prototype that lights an LED, beeps once per confirmed motion event, and logs numbered alerts.<br>
@@ -51,11 +66,6 @@ I'm an Electronics and Communication Engineering undergraduate at **SRM Universi
 - **[Socket Programming in Python](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-)**<br>
   Local TCP and UDP demos with a thread-per-client TCP server. Includes source and console captures.<br>
   [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html)
-
-- **VLSI design and verification** · Verilog HDL, Verilog RTL, self-checking testbenches, Xilinx Vivado, Icarus Verilog, Cadence (basic)
-- **Embedded systems** · Arduino Uno, ESP32, Raspberry Pi, sensor interfacing, I2C, Arduino IDE
-- **Programming and engineering tools** · C, Embedded C++, Python, MATLAB, Simulink
-- **Software and applied AI** · NumPy, scikit-image, Hindsight, FastAPI, Next.js
 
 [Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
 
