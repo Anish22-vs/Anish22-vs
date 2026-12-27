@@ -4,7 +4,7 @@
 
 I'm an Electronics and Communication Engineering undergraduate at SRM University-AP. I build and verify digital circuits, prototype embedded systems, and explore how agentic AI can support engineering decisions. I'm seeking internships in VLSI verification, embedded systems, or IoT.
 
-[Portfolio](https://anish-kuchipudi-portfolio.vercel.app/) · [Résumé](https://github.com/Anish22-vs/resume) · [LinkedIn](https://www.linkedin.com/in/anish-kuchipudi-197359349/)
+[Portfolio](https://anish-kuchipudi-portfolio.vercel.app/) · [Resume](https://github.com/Anish22-vs/resume) · [LinkedIn](https://www.linkedin.com/in/anish-kuchipudi-197359349/)
 
 ## Projects
 
