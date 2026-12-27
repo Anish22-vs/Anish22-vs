@@ -10,6 +10,10 @@ I'm an Electronics and Communication Engineering undergraduate at SRM University
 
 ### VLSI, embedded systems, and control
 
+- **[CardioEdge — FPGA-Targeted ECG Signal Processing](https://github.com/Anish22-vs/CARDIOEDGE)**<br>
+  Designed a synthesizable Verilog RTL pipeline for ECG filtering, adaptive R-peak detection, BPM calculation and rate alerts, with a Raspberry Pi Python reference and Vivado implementation for Artix-7. Achieved **98.68% F1** in Python validation across five MIT-BIH records (3.25 million samples) and **13/13 beat matches** in a 10-second integrated RTL simulation. Post-route analysis at **20 MHz** reported **+1.618 ns WNS**, **807 LUTs**, **247 registers** and **75 mW estimated on-chip power**. FPGA-targeted simulation and implementation; no physical FPGA deployment.<br>
+  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge.html) · [Live ECG demo](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge-demo.html) · [Vivado reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports)
+
 - **[BathSafe — Smart IoT Bathroom Safety System](https://github.com/Anish22-vs/BATHSAFE-)**<br>
   AWS Winter Hackathon team project. My contribution focused on embedded hardware: Arduino Uno firmware, four sensors (PIR, ultrasonic, sound and DHT11), local buzzer/LED alerts and a Raspberry Pi Python gateway. Integrated USB serial at 115,200 baud with a cloud-connected dashboard for 15-minute safety check-ins and simulated CO alert events.<br>
   [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html) · [Live application](https://bathsafe-msdo.vercel.app/)
