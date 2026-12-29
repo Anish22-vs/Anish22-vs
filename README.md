@@ -14,14 +14,33 @@ Electronics and Communication Engineering undergraduate at **SRM University-AP**
 
 ### Featured Projects
 
+#### VLSI Design & Verification
+
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **CardioEdge** | 16-bit ECG processor matched 13/13 beats in a 10-second RTL simulation | Verilog, Vivado, Python | [Code](https://github.com/Anish22-vs/CARDIOEDGE) · [Demo](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge-demo.html) |
-| **TEA Core** | 32-round encryption core verified with a self-checking testbench | Verilog, Vivado | [Code](https://github.com/Anish22-vs/verilog-tea-encryption) |
-| **BathSafe** | Camera-free safety check-ins with four sensors and local alerts | Arduino Uno, Raspberry Pi, Python | [Code](https://github.com/Anish22-vs/BATHSAFE-) · [Live](https://bathsafe-msdo.vercel.app/) |
-| **ScarTrace** | AI agents matched 25/25 expected inspection decisions on synthetic shipments | Agentic AI, FastAPI, Next.js | [Code](https://github.com/Scartrace/scartrace) · [Live](https://scartrace.vercel.app/) |
-| **Smart Motor Monitor** | Remote motor control and stall detection tested at 130 mA | ESP32, C++, Firebase | [Code](https://github.com/Anish22-vs/Smart-Motor-IoT) |
-| **Crop Segmentation** | Compared R-MCE and CHIO using PSNR, SSIM and runtime | Python, MATLAB | [Code](https://github.com/Anish22-vs/Multilevel-Thresholding-of-Crop-Images-Using-RMCE-and-CHIO) |
+| **CardioEdge** | 16-bit ECG processor matched 13/13 beats in a 10-second RTL simulation | Verilog, Vivado, Python | [Code](https://github.com/Anish22-vs/CARDIOEDGE) · [Demo](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge-demo.html) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge.html) |
+| **RTL Implementation of a Self-Correcting Memory System** | SECDED memory with automatic scrubbing; **23,552/23,552** RTL cases passed; 119 LUTs, 223 registers, 100 MHz synthesis constraint met (+3.722 ns WNS) | Verilog, SystemVerilog, Vivado, Icarus Verilog | [Code](https://github.com/Anish22-vs/siliconshield-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/self-correcting-memory.html) |
+| **TEA Core** | 32-round encryption core verified with a self-checking testbench | Verilog, Vivado | [Code](https://github.com/Anish22-vs/verilog-tea-encryption) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/hardware-tea.html) |
+
+#### Embedded Systems
+
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **BathSafe** | Camera-free safety check-ins with four sensors and local alerts | Arduino Uno, Raspberry Pi, Python | [Code](https://github.com/Anish22-vs/BATHSAFE-) · [Live](https://bathsafe-msdo.vercel.app/) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html) |
+| **Smart Motor Monitor** | Remote motor control and stall detection tested at 130 mA | ESP32, C++, Firebase | [Code](https://github.com/Anish22-vs/Smart-Motor-IoT) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/smart-motor.html) |
+| **Service Counter Arrival Alert** | Arduino Uno and PIR prototype with one audible alert per confirmed motion event and numbered serial logs | Arduino Uno, C++, PIR sensor | [Code](https://github.com/Anish22-vs/arduino-projects) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/arduino-motion-alert.html) |
+
+#### Other Projects
+
+| Project | Domain | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **ScarTrace** | Agentic AI · Semiconductor supply chain | AI agents matched 25/25 expected inspection decisions on synthetic shipments | Agentic AI, FastAPI, Next.js | [Code](https://github.com/Scartrace/scartrace) · [Live](https://scartrace.vercel.app/) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html) |
+| **Crop Segmentation** | Image processing · Research | Compared R-MCE and CHIO using PSNR, SSIM and runtime | Python, MATLAB | [Code](https://github.com/Anish22-vs/Multilevel-Thresholding-of-Crop-Images-Using-RMCE-and-CHIO) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/crop-thresholding.html) |
+| **Learnwise** | Educational software · Adaptive learning | Study planner integrating Classroom assignments, Drive PDFs and adaptive quizzes | JavaScript, PDF.js, logistic regression | [Code](https://github.com/Anish22-vs/PERSONALIZED-LEARNING-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/learnwise.html) · [Live](https://learnwise-study-planner.vercel.app/) |
+| **DC Motor Speed Control with PID** | Control systems · Simulation | MATLAB/Simulink study comparing motor speed tracking with and without PID control | MATLAB, Simulink | [Code](https://github.com/Anish22-vs/PID-CONTROLLER-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/pid-controller.html) |
+| **Socket Programming in Python** | Computer networking | Local TCP and UDP demos with a thread-per-client TCP server, source and console captures | Python, sockets, threading | [Code](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html) |
+
+[CardioEdge implementation reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports) · [Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
 
 ---
 
@@ -43,30 +62,3 @@ Electronics and Communication Engineering undergraduate at **SRM University-AP**
 | **Embedded Systems** | ESP32, Arduino Uno, Raspberry Pi, I²C, UART |
 | **Programming & Tools** | C, C++, Python, MATLAB, Simulink, Git |
 
----
-
-<details>
-<summary>More projects and case studies</summary>
-
-[CardioEdge](https://anish-kuchipudi-portfolio.vercel.app/projects/cardioedge.html) · [TEA Core](https://anish-kuchipudi-portfolio.vercel.app/projects/hardware-tea.html) · [BathSafe](https://anish-kuchipudi-portfolio.vercel.app/projects/bathsafe.html) · [ScarTrace](https://anish-kuchipudi-portfolio.vercel.app/projects/scartrace.html) · [Smart Motor Monitor](https://anish-kuchipudi-portfolio.vercel.app/projects/smart-motor.html) · [Crop Segmentation](https://anish-kuchipudi-portfolio.vercel.app/projects/crop-thresholding.html)
-
-[CardioEdge implementation reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports)
-
-- **[Service Counter Arrival Alert](https://github.com/Anish22-vs/arduino-projects)**<br>
-  Arduino Uno and PIR prototype that lights an LED, beeps once per confirmed motion event, and logs numbered alerts.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/arduino-motion-alert.html)
-
-- **[DC Motor Speed Control with PID](https://github.com/Anish22-vs/PID-CONTROLLER-)**<br>
-  MATLAB and Simulink study comparing DC motor speed tracking with and without a PID controller.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/pid-controller.html)
-- **[Learnwise](https://github.com/Anish22-vs/PERSONALIZED-LEARNING-)**<br>
-  Study planner that combines Google Classroom assignments and Drive PDFs with adaptive quizzes.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/learnwise.html) · [Live demo](https://learnwise-study-planner.vercel.app/)
-
-- **[Socket Programming in Python](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-)**<br>
-  Local TCP and UDP demos with a thread-per-client TCP server. Includes source and console captures.<br>
-  [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html)
-
-[Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
-
-</details>
