@@ -2,7 +2,7 @@
 
 **VLSI Design & Verification · Embedded Systems · Applied AI**
 
-<a href="https://anish-kuchipudi-portfolio.vercel.app/"><img src="./assets/profile/portfolio.png" width="165" height="20" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/anish-kuchipudi-197359349/"><img src="./assets/profile/linkedin.png" width="159" height="20" alt="LinkedIn"></a> <a href="mailto:anishkuchipudi@gmail.com"><img src="./assets/profile/email.png" width="218" height="20" alt="Email anishkuchipudi@gmail.com"></a> <a href="https://github.com/Anish22-vs/resume"><img src="./assets/profile/resume.png" width="91" height="20" alt="Resume"></a>
+<a href="https://anish-kuchipudi-portfolio.vercel.app/"><img src="./assets/profile/portfolio.png" width="165" height="20" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/anish-kuchipudi-197359349/"><img src="./assets/profile/linkedin.png" width="159" height="20" alt="LinkedIn"></a> <a href="mailto:anishkuchipudi@gmail.com"><img src="./assets/profile/email.png" width="218" height="20" alt="Email anishkuchipudi@gmail.com"></a> <a href="https://github.com/Anish22-vs/resume" title="Latest VLSI resume and preview"><img src="./assets/profile/resume.png" width="91" height="20" alt="VLSI Resume"></a>
 
 ---
 
@@ -40,7 +40,7 @@ Electronics and Communication Engineering undergraduate at **SRM University-AP**
 | **DC Motor Speed Control with PID** | Control systems · Simulation | MATLAB/Simulink study comparing motor speed tracking with and without PID control | MATLAB, Simulink | [Code](https://github.com/Anish22-vs/PID-CONTROLLER-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/pid-controller.html) |
 | **Socket Programming in Python** | Computer networking | Local TCP and UDP demos with a thread-per-client TCP server, source and console captures | Python, sockets, threading | [Code](https://github.com/Anish22-vs/SOCKET-PROGRAMMING-) · [Case study](https://anish-kuchipudi-portfolio.vercel.app/projects/socket-programming.html) |
 
-[CardioEdge implementation reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports) · [Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
+[CardioEdge implementation reports](https://github.com/Anish22-vs/CARDIOEDGE/tree/main/vivado_reports) · [Portfolio source](https://github.com/Anish22-vs/PORTFOLIO) · [Latest VLSI résumé (PDF)](https://github.com/Anish22-vs/resume/blob/main/anish-kuchipudi.pdf) · [All repositories on GitHub](https://github.com/Anish22-vs?tab=repositories)
 
 ---
 
