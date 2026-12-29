@@ -57,8 +57,9 @@ Electronics and Communication Engineering undergraduate at **SRM University-AP**
 
 | Domain | Technologies |
 | :--- | :--- |
-| **RTL Design** | Verilog HDL, finite state machines, fixed-point arithmetic |
-| **Verification** | Vivado, Icarus Verilog, self-checking testbenches, waveform analysis |
+| **RTL Design** | Verilog HDL, finite state machines, fixed-point arithmetic, SECDED error correction |
+| **RTL Simulation & Verification** | RTL simulation, SystemVerilog testbenches, self-checking testbenches, fault injection, waveform analysis, Vivado XSIM, Icarus Verilog |
+| **FPGA Synthesis & Timing Analysis** | Vivado, Artix-7 synthesis, static timing analysis (STA), resource utilization analysis, XDC clock constraints |
 | **Embedded Systems** | ESP32, Arduino Uno, Raspberry Pi, I²C, UART |
 | **Programming & Tools** | C, C++, Python, MATLAB, Simulink, Git |
 
